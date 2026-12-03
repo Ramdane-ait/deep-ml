@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T13:18:36.229Z",
+  "generated_at": "2026-12-03T15:11:47.654Z",
   "items": {
     "problem:945": {
       "kind": "problem",
@@ -234,6 +234,19 @@
       "last_pushed_at": "2026-12-03T13:18:35.359Z",
       "language": "python",
       "lines": 15
+    },
+    "intuition:invent-the-score": {
+      "kind": "intuition",
+      "id": "invent-the-score",
+      "title": "Invent the score",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/invent-the-score",
+      "path": "intuition/invent-the-score-invent-the-score",
+      "first_solved_at": "2026-12-03T15:11:45.536Z",
+      "last_pushed_at": "2026-12-03T15:11:45.536Z",
+      "language": "python",
+      "lines": 9
     }
   }
 }
