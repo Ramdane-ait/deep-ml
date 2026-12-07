@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T13:57:23.393Z",
+  "generated_at": "2026-12-07T14:31:09.187Z",
   "items": {
     "problem:945": {
       "kind": "problem",
@@ -260,6 +260,19 @@
       "last_pushed_at": "2026-12-07T13:57:22.602Z",
       "language": "python",
       "lines": 26
+    },
+    "problem:1081": {
+      "kind": "problem",
+      "id": "1081",
+      "title": "Causal Cumulative Mean via Triangular Matrix Multiply",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1081",
+      "path": "problems/1081-causal-cumulative-mean-via-triangular-matrix-multiply",
+      "first_solved_at": "2026-12-07T14:31:07.847Z",
+      "last_pushed_at": "2026-12-07T14:31:07.847Z",
+      "language": "python",
+      "lines": 14
     }
   }
 }
