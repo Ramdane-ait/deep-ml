@@ -17,11 +17,12 @@ def mh_attn(X: np.ndarray, W_q: np.ndarray, W_k: np.ndarray, W_v: np.ndarray,W_o
     Q = (X @ W_q).reshape((batch_size, seq_len, num_heads, d_k)).transpose((0,2,1,3))
     K = (X @ W_k).reshape((batch_size, seq_len, num_heads, d_k)).transpose((0,2,1,3))
     V = (X @ W_v).reshape((batch_size, seq_len, num_heads, d_k)).transpose((0,2,1,3))
-    heads = [
-        attn(Q[:,i,:,:], K[:,i,:,:], V[:,i,:,:]) for i in range(num_heads)
-    ]
+    heads = attn(Q, K, V)
+    
+    heads = heads.transpose((0,2,1,3))
+    heads = heads.reshape((batch_size, seq_len, d_model))
 
-    return  np.dot(np.concatenate(heads, axis=-1), W_o)
+    return  heads @ W_o
 
 
 def layerNorm(X: np.ndarray, gamma: np.ndarray, beta: np.ndarray, eps: float):
